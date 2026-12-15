@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versions follow
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.29] - 2026-12-15
+
+### Changed
+
+- The dsh-credentials and dsh-tools peers accept DSH 0.3.0 release candidates; the plugin was skipped by the plugin-manager compatibility check on 0.3.0-rc.2 because its ranges stopped at the 0.2.x core.
+
 ## [0.2.28] - 2026-11-20
 
 ### Added
